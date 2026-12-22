@@ -1,1 +1,1 @@
-I am a human , not an agent.
+I am a human and an agent.
